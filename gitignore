@@ -1,0 +1,10 @@
+serverTCP
+clientTCP
+serverUDP
+clientUDP
+*.o
+*.out
+*.exe
+
+.vscode/
+.DS_Store
